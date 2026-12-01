@@ -1,0 +1,256 @@
+
+.message-box {
+    direction: ltr;
+  width: 350px;
+  margin: 0 auto;
+  border: 2px double black;
+  padding: 1rem;
+  text-align: left;
+  margin-top: 10rem;
+  margin-bottom: 2rem;
+  transition: all 0.3s;
+  border-radius: 10px;
+  box-shadow: 1px 1px 20px black;
+}
+.message-box:hover {
+  background: rgba(70, 226, 27, 0.323);
+  padding: 1rem;
+  border-radius: 15px;
+  box-shadow: inset 0 0 15px black;
+}
+.message-header-title {
+  margin-bottom: 5px;
+  padding: 2px;
+  text-align: center;
+}
+.social-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.73rem;
+}
+.social-link {
+  color: black;
+  &:hover {
+    color: white;
+  }
+}
+.footer{
+    background: rgba(255, 255, 255, 0.372);
+}
+
+/* =================================
+   RESPONSIVE DESIGN - AMIN CAFE
+   ================================= */
+
+
+/* -------- TABLET -------- */
+
+@media (max-width: 800px) {
+
+    /* Header */
+
+    #header {
+        width: 95%;
+        right: 2.5%;
+        margin: 0;
+        padding: 12px 16px;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    #header .navbar-list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+
+    /* Products */
+
+    .menu-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+        margin: 60px 16px 36px;
+    }
+
+    .menu-list .menu-item {
+        width: auto;
+        min-width: 0;
+        padding: 18px;
+    }
+
+    .menu-list .menu-item .menu-img {
+        width: 100%;
+        max-width: 200px;
+        height: 180px;
+        object-fit: contain;
+    }
+
+
+    /* Footer */
+
+    #footer .footer-info-box {
+        flex-wrap: wrap;
+        gap: 24px;
+    }
+
+    #footer .footer-info-box .footer-section {
+        width: 100%;
+    }
+}
+
+
+/* -------- MOBILE -------- */
+
+@media (max-width: 520px) {
+
+    /* Header */
+
+    #header {
+        display: grid;
+        grid-template-columns: 50px minmax(0, 1fr);
+        align-items: center;
+        width: calc(100% - 20px);
+        right: 10px;
+        top: 12px;
+        margin: 0;
+        padding: 10px 12px;
+        gap: 10px 12px;
+        border-radius: 22px;
+    }
+
+    #header .logo-link {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    #header .logo-link .logo-img {
+        width: 50px;
+    }
+
+    #header nav {
+        grid-column: 2;
+        grid-row: 1;
+        width: 100%;
+        min-width: 0;
+    }
+
+    #header .navbar-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        padding: 0;
+        font-size: 13px;
+    }
+
+    #header .navbar-list > li {
+        padding: 5px 0;
+    }
+
+    #header .header-contact-link {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-self: center;
+        white-space: nowrap;
+        text-align: center;
+    }
+
+
+    /* Products */
+
+    .main-container {
+        margin-top: 155px;
+    }
+
+    .menu-list {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+        margin: 24px 12px 30px;
+    }
+
+    .menu-list .menu-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px;
+    }
+
+    .menu-list .menu-item .menu-img {
+        width: 100%;
+        max-width: 230px;
+        height: 200px;
+        object-fit: contain;
+        margin: 0 auto;
+    }
+
+    .menu-list .menu-item .menu-title {
+        text-align: center;
+    }
+
+    .menu-list .menu-item .menu-info-box {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .menu-list .menu-item .menu-info-box .order-link {
+        display: inline-block;
+        white-space: nowrap;
+    }
+
+    /* Like Button */
+
+    .like-btn {
+        opacity: 1;
+        visibility: visible;
+    }
+
+
+    /* Footer */
+
+    #footer {
+        padding: 24px 16px;
+    }
+
+    #footer .footer-info-box {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 24px;
+    }
+
+    #footer .footer-info-box .footer-section {
+        width: 100%;
+    }
+
+    #footer .footer-info-box .footer-section .footer-text {
+        line-height: 2;
+    }
+
+    #footer .footer-copyright {
+        overflow-wrap: anywhere;
+        margin-top: 24px;
+    }
+}
+
+
+/* -------- SMALL MOBILE -------- */
+
+@media (max-width: 380px) {
+
+    #header .navbar-list {
+        font-size: 11px;
+        gap: 6px;
+    }
+
+    #header .logo-link .logo-img {
+        width: 42px;
+    }
+
+    .menu-list .menu-item {
+        padding: 12px;
+    }
+}
